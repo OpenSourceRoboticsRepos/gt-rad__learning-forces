@@ -1,0 +1,10 @@
+.git
+PhysXSDK/Documentation
+PhysXSDK/media
+PhysXSDK/externals
+PhysXSDK/Bin/linux32
+PhysXSDK/Bin/vc*
+PhysXSDK/Lib/vc*
+PhysXSDK/Snippets
+PhysXSDK/*.html
+physx_simulation/build
